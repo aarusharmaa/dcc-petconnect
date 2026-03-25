@@ -1,0 +1,102 @@
+.booking {
+  padding: 90px 110px;
+  background: #f8fafc;
+  font-family: "Poppins", sans-serif;
+}
+
+/* HEADINGS */
+.booking h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 18px;
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.dropdown {
+  padding: 11px 20px;
+  border-radius: 25px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 14px;
+}
+
+.dropdown:hover {
+  transform: translateY(-1px);
+}
+
+/* GRID */
+.booking-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 36px;
+}
+
+/* LEFT */
+.cities {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.city {
+  padding: 13px 16px;
+  border-radius: 25px;
+  background: #e5e7eb;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.city:hover {
+  background: #d1d5db;
+}
+
+/* ACTIVE */
+.city.active {
+  background: linear-gradient(135deg, #0aa84f, #00c97b);
+  color: white;
+  box-shadow: 0 6px 16px rgba(0, 200, 120, 0.25);
+}
+
+/* RIGHT */
+.facilities {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.facility-card {
+  padding: 16px 20px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  transition: all 0.25s ease;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.facility-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+}
+
+/* SERVICES */
+.services-title {
+  margin-top: 50px;
+}
+
+.services-desc {
+  color: #64748b;
+  margin-top: 8px;
+  font-size: 14px;
+}

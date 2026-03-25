@@ -1,0 +1,206 @@
+/* ===== HERO CONTAINER ===== */
+.hero-container {
+  height: 150vh;
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(-45deg, #0aa84f, #0bcf6f, #00a86b, #0aa84f);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+}
+
+/* 🔥 DEPTH OVERLAY */
+.hero-bg-overlay {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255,255,255,0.15), transparent);
+  top: 60%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 80px;
+  color: white;
+}
+
+/* ===== LEFT ===== */
+.hero-left {
+  max-width: 520px;
+}
+
+/* 🔥 TITLE */
+.gradient-text {
+  font-size: 78px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -1px;
+
+  background: linear-gradient(90deg, #ffffff, #e6fff2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 🔥 TEXT */
+.dynamic-text {
+  margin: 20px 0;
+  font-size: 17px;
+  opacity: 0.9;
+  line-height: 1.5;
+
+  animation: fadeText 0.4s ease;
+}
+
+/* ===== INPUT ===== */
+.input-box {
+  display: flex;
+  margin-top: 22px;
+}
+
+.input-box input {
+  padding: 14px 16px;
+  border-radius: 30px;
+  border: none;
+  width: 260px;
+
+  background: rgba(255,255,255,0.2);
+  color: white;
+
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+  outline: none;
+}
+
+/* placeholder */
+.input-box input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.input-box input:focus {
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.3);
+}
+
+/* ===== BUTTON ===== */
+.cta-btn {
+  margin-left: 10px;
+  padding: 14px 22px;
+  border-radius: 30px;
+
+  background: linear-gradient(135deg, #002b45, #005c97);
+  color: white;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+}
+
+/* ===== STORE ===== */
+.stores {
+  margin-top: 14px;
+}
+
+.store-btn {
+  margin-right: 12px;
+  padding: 7px 14px;
+  border-radius: 18px;
+
+  background: rgba(255,255,255,0.2);
+  font-size: 13px;
+
+  transition: all 0.25s ease;
+}
+
+.store-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* ===== RIGHT ===== */
+.hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🔥 PHONE */
+.phone-img {
+  height: 520px;
+
+  transition: transform 0.25s ease;
+
+  filter: drop-shadow(0 25px 50px rgba(0,0,0,0.4));
+}
+
+/* subtle float */
+.phone-img {
+  animation: floatPhone 5s ease-in-out infinite;
+}
+
+@keyframes floatPhone {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+/* ===== CURSOR GLOW ===== */
+.cursor-glow {
+  position: fixed;
+  width: 180px;
+  height: 180px;
+
+  background: radial-gradient(circle, rgba(255,255,255,0.15), transparent);
+  border-radius: 50%;
+
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 999;
+}
+/* IMAGE FADE */
+.fade-img {
+  animation: fadeImg 0.4s ease;
+}
+
+@keyframes fadeImg {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* TEXT FADE */
+.text-fade {
+  animation: fadeTextSmooth 0.4s ease;
+}
+
+@keyframes fadeTextSmooth {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

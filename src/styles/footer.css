@@ -1,0 +1,26 @@
+.footer {
+  background: #0c1a24;
+  color: white;
+  padding: 60px;
+}
+
+.footer-bottom {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.footer-bottom input {
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  width: 250px;
+}
+
+.footer-bottom button {
+  background: #0aa84f;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+}
